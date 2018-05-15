@@ -1,5 +1,7 @@
 import UIKit
 import GameplayKit
+
+
 let MIN : UInt32 = 1
 let MAX : UInt32 = 4
 let arr = [1,2,3,4,5]
