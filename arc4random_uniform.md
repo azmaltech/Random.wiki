@@ -2,4 +2,5 @@
        firstLabel.text = "\(myRandom)"
         
 //        let myRandom2 = arc4random_uniform(10) + 10
+
 //          firstLabel.text = "\(myRandom2)"
